@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pathar Kaghaz Qainchi: rock paper scissors</title>
+  <link rel="icon" href="../../assets/favicon.svg" />
+  <link rel="stylesheet" href="../../assets/theme.css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <a class="back" href="../../index.html">← Arcade</a>
+    <h1>Pathar Kaghaz Qainchi</h1>
+    <span class="urdu">پتھر کاغذ قینچی</span>
+  </header>
+
+  <main class="stage">
+    <section class="frame arena">
+      <div class="fighter">
+        <span class="who">You</span>
+        <div class="hand" id="youHand"></div>
+        <b class="pts" id="youPts">0</b>
+      </div>
+      <p class="verdict" id="verdict" aria-live="polite">First to 3 wins the match</p>
+      <div class="fighter">
+        <span class="who">Computer</span>
+        <div class="hand" id="cpuHand"></div>
+        <b class="pts" id="cpuPts">0</b>
+      </div>
+    </section>
+
+    <div class="choices" id="choices">
+      <button class="choice" data-move="rock"><span class="icon"></span>Pathar <small>(R)</small></button>
+      <button class="choice" data-move="paper"><span class="icon"></span>Kaghaz <small>(P)</small></button>
+      <button class="choice" data-move="scissors"><span class="icon"></span>Qainchi <small>(S)</small></button>
+    </div>
+
+    <div class="row controls">
+      <label class="toggle"><input type="checkbox" id="clever" /> Clever computer (it learns your favourite move)</label>
+      <button class="btn ghost" id="newMatch">New match</button>
+      <button class="btn ghost" id="muteBtn">Sound on</button>
+    </div>
+
+    <ol class="history" id="history" aria-label="Last rounds"></ol>
+  </main>
+
+  <script src="../../assets/sound.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,19 @@
+.tally { max-width: 420px; margin: 0 auto; text-align: center; }
+.count { margin: 0.5rem 0 0.75rem; font: 400 clamp(4rem, 18vw, 6.5rem)/1 "Bungee Shade", sans-serif; color: var(--ink); }
+.count.up { color: var(--peacock); }
+.count.down { color: var(--rose); }
+.count.bump { animation: bump 0.18s; }
+@keyframes bump { 50% { transform: scale(1.08); } }
+
+.ring { height: 10px; background: #ece7da; border-radius: 99px; overflow: hidden; }
+#progress { display: block; height: 100%; width: 0; background: var(--marigold); transition: width 0.2s; }
+.goal-text { color: var(--muted); margin: 0.6rem 0 1.5rem; }
+.goal-text.done { color: var(--peacock); font-weight: 700; }
+
+.big-btns { display: grid; grid-template-columns: 1fr 2fr; gap: 0.75rem; }
+.big-btns .btn { font-size: 2.2rem; padding: 1.2rem 0; }
+
+.settings { justify-content: center; margin-top: 1.5rem; }
+.settings label { display: flex; align-items: center; gap: 0.4rem; font-weight: 700; }
+.settings input { width: 6.5rem; }
+.center { text-align: center; margin: 1.75rem auto 0; }

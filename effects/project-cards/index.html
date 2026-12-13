@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Project cards slider</title>
+  <link rel="icon" href="../../assets/favicon.svg" />
+  <link rel="stylesheet" href="../../assets/theme.css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <a class="back" href="../../index.html">← Arcade</a>
+    <h1>Project cards</h1>
+
+  </header>
+
+  <main class="stage">
+    <section class="slider" aria-label="My projects">
+      <div class="track" id="track"></div>
+      <div class="slider-nav">
+        <button class="arrow" id="prev" aria-label="Previous">‹</button>
+        <div class="dots" id="dots"></div>
+        <button class="arrow" id="next" aria-label="Next">›</button>
+      </div>
+    </section>
+    <p class="note">Drag or swipe the cards, or use the arrows. The tutorial version loaded the Swiper library (and crashed because of a lowercase <code>new swiper</code>). This one uses CSS scroll-snap and about 40 lines of my own JavaScript.</p>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

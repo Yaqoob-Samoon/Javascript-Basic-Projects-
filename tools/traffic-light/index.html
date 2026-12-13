@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Traffic signal</title>
+  <link rel="icon" href="../../assets/favicon.svg" />
+  <link rel="stylesheet" href="../../assets/theme.css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <a class="back" href="../../index.html">← Arcade</a>
+    <h1>Traffic signal</h1>
+    <span class="urdu">اشارہ</span>
+  </header>
+
+  <main class="stage">
+    <div class="signal-layout">
+      <section class="pole" aria-label="Traffic signal">
+        <div class="light red" id="red"></div>
+        <div class="light yellow" id="yellow"></div>
+        <div class="light green" id="green"></div>
+        <p class="timer" id="timer" aria-live="off">0</p>
+      </section>
+
+      <aside>
+        <p class="state" id="state">Stop</p>
+        <p class="note">Like the signals with countdown timers on Shahrah-e-Faisal. Press the button to cross: if the light is green, it waits a few seconds and then turns red so you can walk.</p>
+        <div class="row">
+          <button class="btn" id="walkBtn">Press to cross</button>
+          <button class="btn ghost" id="pauseBtn">Pause</button>
+        </div>
+        <p class="walk" id="walk"></p>
+      </aside>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

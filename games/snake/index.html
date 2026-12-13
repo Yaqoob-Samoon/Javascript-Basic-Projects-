@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Saanp: snake that eats mangoes</title>
+  <link rel="icon" href="../../assets/favicon.svg" />
+  <link rel="stylesheet" href="../../assets/theme.css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <a class="back" href="../../index.html">← Arcade</a>
+    <h1>Saanp</h1>
+    <span class="urdu">سانپ</span>
+  </header>
+
+  <main class="stage snake-layout">
+    <section class="board-wrap frame">
+      <div id="board" aria-label="Snake board"></div>
+
+      <div id="overlay" class="overlay">
+        <h2 id="overlayTitle">Saanp</h2>
+        <p id="overlayText">Eat the mangoes. Don't hit yourself.</p>
+        <button class="btn" id="startBtn">Start</button>
+      </div>
+    </section>
+
+    <aside class="side">
+      <div class="scores">
+        <div><span class="label">Score</span><b id="score">0</b></div>
+        <div><span class="label">Best</span><b id="best">0</b></div>
+        <div><span class="label">Level</span><b id="level">1</b></div>
+      </div>
+
+      <div class="row">
+        <button class="btn peacock" id="pauseBtn" disabled>Pause</button>
+        <button class="btn rose" id="restartBtn">Restart</button>
+        <button class="btn ghost" id="muteBtn">Sound on</button>
+      </div>
+
+      <label class="toggle">
+        <input type="checkbox" id="wrapMode" />
+        No walls (go through the edges)
+      </label>
+
+      <div class="dpad" aria-label="Touch controls">
+        <button data-dir="up" aria-label="Up">▲</button>
+        <button data-dir="left" aria-label="Left">◀</button>
+        <button data-dir="right" aria-label="Right">▶</button>
+        <button data-dir="down" aria-label="Down">▼</button>
+      </div>
+
+      <p class="note">
+        Arrow keys or WASD to move, Space to pause. On a phone, swipe on the board
+        or use the buttons. It speeds up every 5 mangoes.
+      </p>
+    </aside>
+  </main>
+
+  <script src="../../assets/sound.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

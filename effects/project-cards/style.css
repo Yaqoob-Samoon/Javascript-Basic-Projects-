@@ -1,0 +1,51 @@
+.track {
+  display: flex;
+  gap: 1.5rem;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  scroll-behavior: smooth;
+  padding: 12px 12px 1.5rem;
+  scrollbar-width: none;
+}
+.track::-webkit-scrollbar { display: none; }
+
+.card {
+  flex: 0 0 min(320px, 82%);
+  scroll-snap-align: center;
+  background: var(--paper);
+  color: var(--ink);
+  border-radius: var(--radius);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  box-shadow: 0 0 0 4px var(--marigold);
+}
+.card .band {
+  height: 120px;
+  position: relative;
+  display: grid;
+  place-items: center;
+  font: 400 2.8rem/1 "Bungee Shade", sans-serif;
+  color: var(--paper);
+}
+.card .band::after {
+  content: "";
+  position: absolute; left: 0; right: 0; bottom: -1px;
+  height: 18px;
+  background: var(--jhalar) repeat-x;
+  transform: scaleY(-1);
+}
+.card .body { padding: 1.4rem 1.3rem 1.3rem; display: flex; flex-direction: column; gap: 0.6rem; flex: 1; }
+.card h3 { margin: 0; font: 400 1.2rem "Bungee", sans-serif; }
+.card p { margin: 0; color: var(--muted); font-size: 0.95rem; }
+.card .stack { font-size: 0.85rem; font-weight: 700; color: var(--peacock); }
+.card .links { margin-top: auto; padding-top: 0.75rem; display: flex; gap: 1rem; }
+.card .links a { color: var(--rose); font-weight: 700; }
+
+.slider-nav { display: flex; align-items: center; justify-content: center; gap: 1rem; }
+.arrow { width: 44px; height: 44px; border-radius: 50%; border: 2px solid rgba(255,253,247,.3); background: none; color: var(--paper); font-size: 1.6rem; line-height: 1; cursor: pointer; }
+.arrow:hover { border-color: var(--marigold); color: var(--marigold); }
+.dots { display: flex; gap: 0.5rem; }
+.dots button { width: 10px; height: 10px; border-radius: 99px; border: 0; padding: 0; background: rgba(255,253,247,.3); cursor: pointer; transition: width 0.25s; }
+.dots button.on { width: 28px; background: var(--marigold); }
+.note code { color: var(--marigold); }
