@@ -1,0 +1,18 @@
+.typing { min-height: 60vh; display: grid; align-content: center; gap: 0.5rem; }
+.intro { margin: 0; color: var(--marigold); font-weight: 700; font-size: 1.2rem; }
+.line {
+  margin: 0;
+  font: 400 clamp(1.9rem, 6.5vw, 4rem)/1.15 "Bungee", sans-serif;
+  min-height: 2.4em;
+}
+#typed { color: var(--rose); }
+.caret {
+  display: inline-block;
+  width: 0.12em;
+  height: 0.9em;
+  margin-left: 0.08em;
+  background: var(--marigold);
+  vertical-align: -0.05em;
+  animation: blink 0.9s steps(1) infinite;
+}
+@keyframes blink { 50% { opacity: 0; } }

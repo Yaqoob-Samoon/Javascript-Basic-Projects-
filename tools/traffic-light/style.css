@@ -1,0 +1,33 @@
+.signal-layout { display: grid; grid-template-columns: auto 1fr; gap: 4rem; align-items: center; max-width: 720px; margin: 0 auto; }
+
+.pole {
+  background: #10182e;
+  padding: 1.1rem;
+  border-radius: 24px;
+  display: grid;
+  gap: 0.9rem;
+  box-shadow: 0 0 0 4px var(--marigold), 0 0 0 9px var(--rose);
+}
+.light { width: 96px; height: 96px; border-radius: 50%; background: #262f45; transition: background 0.2s, box-shadow 0.2s; }
+.light.red.on { background: #ff3b3b; box-shadow: 0 0 34px #ff3b3b; }
+.light.yellow.on { background: #ffc527; box-shadow: 0 0 34px #ffc527; }
+.light.green.on { background: #2fe08a; box-shadow: 0 0 34px #2fe08a; }
+
+.timer {
+  margin: 0;
+  text-align: center;
+  font: 400 2.2rem/1 "Bungee", sans-serif;
+  color: #ff3b3b;
+  background: #000;
+  border-radius: 10px;
+  padding: 0.5rem 0;
+}
+
+.state { margin: 0 0 0.5rem; font: 400 2.6rem/1 "Bungee Shade", sans-serif; color: var(--marigold); }
+.walk { min-height: 1.5em; font-weight: 700; color: #2fe08a; }
+
+@media (max-width: 600px) {
+  .signal-layout { grid-template-columns: 1fr; gap: 2rem; justify-items: center; text-align: center; }
+  .light { width: 74px; height: 74px; }
+  .signal-layout .row { justify-content: center; }
+}

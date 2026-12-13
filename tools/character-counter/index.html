@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Character counter</title>
+  <link rel="icon" href="../../assets/favicon.svg" />
+  <link rel="stylesheet" href="../../assets/theme.css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <a class="back" href="../../index.html">← Arcade</a>
+    <h1>Character counter</h1>
+
+  </header>
+
+  <main class="stage">
+    <section class="frame cc">
+      <div class="row limits" role="radiogroup" aria-label="Limit">
+        <span>Writing for:</span>
+        <label><input type="radio" name="limit" value="280" checked /> X / Twitter (280)</label>
+        <label><input type="radio" name="limit" value="160" /> SMS (160)</label>
+        <label><input type="radio" name="limit" value="220" /> LinkedIn headline (220)</label>
+      </div>
+      <textarea id="text" rows="7" placeholder="Start typing or paste your text here…"></textarea>
+      <div class="meter"><span id="bar"></span></div>
+      <div class="stats">
+        <p><b id="chars">0</b> characters</p>
+        <p><b id="words">0</b> words</p>
+        <p><b id="left">280</b> left</p>
+        <p><b id="read">0 s</b> to read</p>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

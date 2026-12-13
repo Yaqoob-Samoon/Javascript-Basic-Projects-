@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tally counter</title>
+  <link rel="icon" href="../../assets/favicon.svg" />
+  <link rel="stylesheet" href="../../assets/theme.css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <a class="back" href="../../index.html">← Arcade</a>
+    <h1>Tally counter</h1>
+    <span class="urdu">گنتی</span>
+  </header>
+
+  <main class="stage">
+    <section class="frame tally">
+      <p class="count" id="count" aria-live="polite">0</p>
+      <div class="ring"><span id="progress"></span></div>
+      <p class="goal-text" id="goalText">No target set</p>
+
+      <div class="big-btns">
+        <button class="btn rose" id="minus" aria-label="Minus">−</button>
+        <button class="btn plus" id="plus" aria-label="Plus">+</button>
+      </div>
+
+      <div class="row settings">
+        <label>Step
+          <select id="step"><option>1</option><option>5</option><option>10</option></select>
+        </label>
+        <label>Target
+          <input type="number" id="target" min="0" placeholder="e.g. 33" />
+        </label>
+        <button class="btn ghost" id="reset">Reset</button>
+      </div>
+    </section>
+    <p class="note center">Press + / − or the arrow keys, 0 to reset. Your count is saved if you close the page. Use it for laps, reps, or anything you need to count.</p>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

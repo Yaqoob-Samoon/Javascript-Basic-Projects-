@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Digital clock: Karachi and the world</title>
+  <link rel="icon" href="../../assets/favicon.svg" />
+  <link rel="stylesheet" href="../../assets/theme.css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <a class="back" href="../../index.html">← Arcade</a>
+    <h1>Digital clock</h1>
+    <span class="urdu">گھڑی</span>
+  </header>
+
+  <main class="stage">
+    <section class="frame clock-main">
+      <p class="city">Karachi</p>
+      <p class="time" id="mainTime">--:--<span id="mainSec">:--</span> <small id="mainAmpm"></small></p>
+      <p class="date" id="mainDate"></p>
+    </section>
+
+    <div class="row controls">
+      <button class="btn" id="formatBtn">Switch to 24-hour</button>
+      <label>Add a city
+        <select id="cityPick">
+          <option value="">Choose…</option>
+          <option value="Asia/Dubai">Dubai</option>
+          <option value="Asia/Riyadh">Riyadh</option>
+          <option value="Europe/London">London</option>
+          <option value="America/Toronto">Toronto</option>
+          <option value="America/New_York">New York</option>
+          <option value="Asia/Tokyo">Tokyo</option>
+          <option value="Asia/Shanghai">Beijing</option>
+          <option value="Europe/Istanbul">Istanbul</option>
+          <option value="Australia/Sydney">Sydney</option>
+        </select>
+      </label>
+    </div>
+
+    <ul class="cities" id="cities"></ul>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

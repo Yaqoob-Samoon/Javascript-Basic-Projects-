@@ -1,0 +1,18 @@
+.cc { max-width: 720px; margin: 0 auto; }
+.limits { font-size: 0.95rem; margin-bottom: 1rem; }
+.limits span { font-weight: 700; }
+.limits label { display: flex; gap: 0.35rem; align-items: center; cursor: pointer; }
+.limits input { accent-color: var(--rose); }
+textarea { width: 100%; resize: vertical; font-size: 1.05rem; line-height: 1.5; }
+
+.meter { height: 8px; border-radius: 99px; background: #ece7da; margin: 0.9rem 0; overflow: hidden; }
+#bar { display: block; height: 100%; width: 0; background: var(--peacock); transition: width 0.15s, background 0.2s; }
+#bar.warn { background: var(--marigold); }
+#bar.over { background: var(--rose); }
+
+.stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 0.5rem; text-align: center; }
+.stats p { margin: 0; color: var(--muted); font-size: 0.9rem; }
+.stats b { display: block; font: 400 1.6rem/1.2 "Bungee", sans-serif; color: var(--ink); }
+#left.over { color: var(--rose); }
+
+@media (max-width: 520px) { .stats { grid-template-columns: repeat(2, 1fr); row-gap: 1rem; } }

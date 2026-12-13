@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Zero Kaata: tic tac toe</title>
+  <link rel="icon" href="../../assets/favicon.svg" />
+  <link rel="stylesheet" href="../../assets/theme.css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <a class="back" href="../../index.html">← Arcade</a>
+    <h1>Zero Kaata</h1>
+    <span class="urdu">زیرو کاٹا</span>
+  </header>
+
+  <main class="stage zk-layout">
+    <section class="frame board-frame">
+      <div class="grid" id="grid">
+        <!-- 9 buttons are added by script.js -->
+        <svg class="strike" id="strike" viewBox="0 0 3 3" aria-hidden="true">
+          <line id="strikeLine" x1="0" y1="0" x2="0" y2="0" />
+        </svg>
+      </div>
+    </section>
+
+    <aside class="side">
+      <p class="status" id="status" aria-live="polite">X goes first</p>
+
+      <div class="tally">
+        <div><span>X</span><b id="winsX">0</b></div>
+        <div><span>Draw</span><b id="draws">0</b></div>
+        <div><span>O</span><b id="winsO">0</b></div>
+      </div>
+
+      <fieldset class="mode">
+        <legend>Play against</legend>
+        <label><input type="radio" name="mode" value="friend" checked /> A friend</label>
+        <label><input type="radio" name="mode" value="easy" /> Computer (easy)</label>
+        <label><input type="radio" name="mode" value="hard" /> Computer (can't be beaten)</label>
+      </fieldset>
+
+      <div class="row">
+        <button class="btn" id="newRound">New round</button>
+        <button class="btn ghost" id="clearScore">Clear score</button>
+        <button class="btn ghost" id="muteBtn">Sound on</button>
+      </div>
+
+      <p class="note">
+        In Pakistan we call it zero kaata. Against the computer you play X.
+        The hard computer uses the minimax algorithm, so the best you can get is a draw.
+      </p>
+    </aside>
+  </main>
+
+  <script src="../../assets/sound.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

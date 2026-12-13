@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Calendar with Hijri dates</title>
+  <link rel="icon" href="../../assets/favicon.svg" />
+  <link rel="stylesheet" href="../../assets/theme.css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <a class="back" href="../../index.html">← Arcade</a>
+    <h1>Calendar</h1>
+    <span class="urdu">تقویم</span>
+  </header>
+
+  <main class="stage">
+    <div class="cal-layout">
+      <section class="frame cal">
+        <div class="cal-head">
+          <button class="nav" id="prevMonth" aria-label="Previous month">‹</button>
+          <h2 id="monthTitle"></h2>
+          <button class="nav" id="nextMonth" aria-label="Next month">›</button>
+        </div>
+        <div class="weekdays"><span>Mon</span><span>Tue</span><span>Wed</span><span>Thu</span><span>Fri</span><span>Sat</span><span>Sun</span></div>
+        <div class="days" id="days"></div>
+      </section>
+
+      <aside class="picked" aria-live="polite">
+        <p class="weekday" id="pWeekday"></p>
+        <p class="big" id="pDay"></p>
+        <p id="pMonthYear"></p>
+        <p class="hijri" id="pHijri"></p>
+        <button class="btn" id="todayBtn">Back to today</button>
+        <p class="note">Click any day to see its Islamic (Hijri) date. Hijri dates use the Umm al-Qura calendar and can be a day off from the moon sighting in Pakistan.</p>
+      </aside>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
