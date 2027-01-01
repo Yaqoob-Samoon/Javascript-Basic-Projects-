@@ -1,75 +1,143 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Yaqoob's Arcade: JavaScript games and tools</title>
-  <meta name="description" content="Small JavaScript games and tools by Yaqoob Samoon, first written while learning and rebuilt in 2026." />
-  <link rel="icon" href="assets/favicon.svg" />
-  <link rel="stylesheet" href="assets/theme.css" />
-  <link rel="stylesheet" href="assets/hub.css" />
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Yaqoob’s Arcade — Games and tools by Yaqoob Samoon</title>
+  <meta name="description" content="Play Saanp, Zero Kaata and Pathar Kaghaz Qainchi. A collection of games and small tools I made while learning JavaScript.">
+  <link rel="icon" href="assets/favicon.svg">
+  <link rel="stylesheet" href="assets/theme.css?v=2">
+  <link rel="stylesheet" href="assets/hub.css?v=2">
 </head>
-<body>
-  <header class="hero">
-    <div class="hero-inner">
-      <p class="urdu hero-urdu">یعقوب کا آرکیڈ</p>
-      <h1>Yaqoob's Arcade</h1>
-      <p class="lede">
-        Small games and tools I first wrote between 2021 and 2024 while learning
-        JavaScript from YouTube. In 2026 I went back, fixed the bugs and rebuilt
-        each one my own way. No frameworks, just HTML, CSS and JavaScript.
-      </p>
-    </div>
+<body id="top" class="arcade">
+  <header class="masthead">
+    <a class="signature" href="https://github.com/Yaqoob-Samoon" aria-label="Yaqoob Samoon on GitHub">
+      YS<svg aria-hidden="true" viewBox="0 0 32 32" width="22" height="22">
+        <path stroke="currentColor" stroke-width="4" d="M16 0v32M0 16h32M5 5l22 22M5 27 27 5"/>
+      </svg>
+    </a>
+    <span class="urdu" lang="ur" dir="rtl">یعقوب کا آرکیڈ</span>
+    <nav aria-label="On this page">
+      <a href="#games">Games</a>
+      <a href="#tools">Tools</a>
+      <a href="#effects">Effects</a>
+    </nav>
   </header>
 
   <main class="hub">
-    <section aria-labelledby="games-h">
+    <div class="intro">
+      <h1>Yaqoob’s <em>Arcade<svg viewBox="0 0 260 22" preserveAspectRatio="none" aria-hidden="true">
+        <path d="M3 18Q102 -4 257 9Q128 7 58 20" stroke="currentColor" fill="none" stroke-linecap="round" stroke-width="3"/>
+      </svg></em></h1>
+      <p>I made these while learning JavaScript from YouTube between 2021 and 2024. I came back in 2026 to fix the bugs. The snake eats mangoes now.</p>
+    </div>
+
+    <section id="games" aria-labelledby="games-h">
       <h2 id="games-h">Games</h2>
       <div class="games">
         <a class="game" href="games/snake/">
-          <span class="urdu">سانپ</span>
+          <svg class="cover" viewBox="0 0 360 218" aria-hidden="true">
+            <g stroke="#161512" stroke-width="3.6" stroke-linejoin="round" stroke-linecap="round">
+              <!-- The tail loops behind the head. -->
+              <path fill="#161512" d="M-7 137Q18 190 74 166C94 158 111 140 108 119C106 106 90 102 82 115C66 141 114 173 138 158C168 139 132 100 159 70Q173 54 201 58L207 94C180 90 194 135 185 157C161 221 60 200 52 141C43 77 111 54 135 100C168 162 66 248-9 167Z"/>
+              <path fill="none" stroke="#fbf6e9" stroke-width="3" d="M-2 159Q17 183 43 181M62 144Q60 121 67 112M97 170L92 176M105 174L101 180M114 176L111 182M154 112Q151 84 170 73"/>
+              <path fill="#161512" d="M166 76C166 48 206 39 231 52C259 67 231 98 198 98C177 98 164 89 166 76Z"/>
+              <g fill="#fffdf6" stroke-width="3">
+                <ellipse cx="197" cy="56" rx="12" ry="17" transform="rotate(13 197 56)"/>
+                <ellipse cx="219" cy="55" rx="12" ry="17" transform="rotate(9 219 55)"/>
+              </g>
+              <path d="M203 56v5m22-6v5" stroke-width="7"/>
+              <path stroke="#faf6e9" fill="none" stroke-width="2.6" d="M201 78Q211 90 238 78"/>
+              <path stroke="#b63119" stroke-width="3" fill="none" d="M237 79Q252 85 271 76m-14 4 12 5"/>
+              <g class="fruit">
+                <path fill="#ffb52c" d="M282 87C276 60 313 56 324 80C334 100 308 122 280 111C270 107 285 104 282 87Z"/>
+                <path fill="none" d="M294 69Q293 56 288 52"/>
+                <path fill="#5b9a52" d="M294 63Q302 38 329 51Q316 68 294 63Z"/>
+                <path stroke="#fff3bf" fill="none" stroke-width="4" d="M289 88Q287 81 292 77"/>
+              </g>
+              <path fill="none" stroke-width="2.8" d="M153 47l-12-5m21-7-9-12m22 7-1-12M303 134l5 10m7-16 10 6M60 43q0 13-11 16 11 0 12 12 2-13 11-15-11 0-12-13Z"/>
+            </g>
+          </svg>
           <h3>Saanp</h3>
-          <p>Snake that eats mangoes. Levels, no-walls mode, swipe controls.</p>
+          <p>One mango at a time. How long can you go without biting your tail?</p>
+          <span class="action">Play <span aria-hidden="true">→</span></span>
+          <span class="urdu" lang="ur" dir="rtl">سانپ</span>
         </a>
+
         <a class="game" href="games/zero-kaata/">
-          <span class="urdu">زیرو کاٹا</span>
+          <svg class="cover" viewBox="0 0 360 218" aria-hidden="true">
+            <g transform="rotate(-8 180 110)" fill="none" stroke="#171612" stroke-linecap="round" stroke-linejoin="round">
+              <path stroke-width="4.3" d="M147 16Q150 86 143 199M209 23Q206 96 209 197M86 80Q155 78 270 82M83 139Q172 137 269 141"/>
+              <path stroke-width="9" d="M97 35l31 31m1-33L95 65m67 28 30 33m1-33-31 31m65 28 29 32m1-32-32 30"/>
+              <path stroke="#244bd4" stroke-width="8" d="M185 33C155 22 149 70 178 65C201 61 202 34 178 33M113 93C85 94 93 134 115 125C138 116 130 90 109 94M245 93C223 89 215 127 238 128C265 129 265 91 240 93"/>
+              <path stroke="#c03920" stroke-width="5" d="M77 21Q156 95 276 195L159 91"/>
+              <path stroke-width="2.6" d="M291 167l15-5m-11 16 19 2m-26 10 12 6M77 38 60 34m27-13L79 9M59 151l8 16-19-5 17-9-6 18-6-19Z"/>
+            </g>
+          </svg>
           <h3>Zero Kaata</h3>
-          <p>Tic tac toe against a friend or a computer you can't beat.</p>
+          <p>Pass your phone to a friend, or try to beat the computer at tic-tac-toe.</p>
+          <span class="action">Play <span aria-hidden="true">→</span></span>
+          <span class="urdu" lang="ur" dir="rtl">زیرو کاٹا</span>
         </a>
+
         <a class="game" href="games/rock-paper-scissors/">
-          <span class="urdu">پتھر کاغذ قینچی</span>
+          <svg class="cover" viewBox="0 0 360 218" aria-hidden="true">
+            <g stroke="#171612" stroke-linejoin="round" stroke-linecap="round" stroke-width="3.5">
+              <g transform="rotate(13 236 106)">
+                <path fill="#fffdf6" d="M178 30H272L300 58V182L178 184Z"/>
+                <path fill="#ddd7cc" d="M271 30L269 61L300 58Z"/>
+                <path fill="none" stroke="#a3b5d0" stroke-width="2" d="M187 70h101M188 88h99M189 106h99M190 124h98M188 142h98M188 160h99"/>
+                <path stroke="#da6a5c" stroke-width="2" d="M207 33v146"/>
+              </g>
+              <path fill="#151410" d="M53 169 61 137 85 122 113 137 124 165 98 181 67 180Z"/>
+              <path fill="none" stroke="#f9f6e9" stroke-width="2.5" d="M63 159l6-17 15-9m-12 23 4-10"/>
+              <g class="blades">
+                <path fill="#fffdf6" d="M145 89Q173 67 237 32Q229 58 166 104L137 116ZM132 72Q200 93 247 125C212 127 173 105 132 89Z"/>
+                <path stroke-width="3" d="M170 97 231 119M168 84l55-41"/>
+                <path fill="none" stroke-width="15" d="M149 87 124 72M153 96l-15 10"/>
+                <path fill="none" stroke="#284dde" stroke-width="8" d="M149 87 124 72M153 96l-15 10"/>
+                <path fill="#284dde" fill-rule="evenodd" d="M131 77C108 106 45 62 69 36C93 11 147 50 131 77ZM117 69C126 54 88 31 80 46C71 61 109 82 117 69ZM146 105C158 140 94 166 81 134C66 101 131 72 146 105ZM133 110C127 94 86 114 94 129C102 144 138 124 133 110Z"/>
+                <circle cx="161" cy="92" r="6" fill="#ffbd32"/>
+              </g>
+              <path stroke-width="2.4" fill="none" d="M243 76l8-11m-2 19 15-3m-14 13 10 4M45 88l-12-6m16 19-18 3M164 163q2 12 12 13-11 3-12 13-1-10-11-13 10-2 11-13Z"/>
+            </g>
+          </svg>
           <h3>Pathar Kaghaz Qainchi</h3>
-          <p>Rock paper scissors, first to 3, with a computer that learns your habits.</p>
+          <p>Rock, paper, scissors. First to three wins. See if the computer picks up on your habits.</p>
+          <span class="action">Play <span aria-hidden="true">→</span></span>
+          <span class="urdu" lang="ur" dir="rtl">پتھر کاغذ قینچی</span>
         </a>
       </div>
     </section>
 
-    <section aria-labelledby="tools-h">
+    <section id="tools" class="directory" aria-labelledby="tools-h">
       <h2 id="tools-h">Tools</h2>
       <ul class="tools">
-        <li><a href="tools/calculator/"><b>Calculator</b><span>Keyboard support, %, and no 0.30000000000000004</span></a></li>
-        <li><a href="tools/loan-calculator/"><b>Loan calculator</b><span>Monthly qist in rupees with the real bank formula</span></a></li>
-        <li><a href="tools/digital-clock/"><b>Digital clock</b><span>Karachi time plus any other cities you add</span></a></li>
-        <li><a href="tools/calendar/"><b>Calendar</b><span>Full month with the Hijri date for every day</span></a></li>
-        <li><a href="tools/character-counter/"><b>Character counter</b><span>Characters, words and limits for X, SMS and LinkedIn</span></a></li>
-        <li><a href="tools/tally-counter/"><b>Tally counter</b><span>Steps, a target and a saved count</span></a></li>
-        <li><a href="tools/colour-palette/"><b>Colour palette</b><span>Five colours that go together, lock and copy</span></a></li>
-        <li><a href="tools/traffic-light/"><b>Traffic signal</b><span>Countdown timer and a button to cross</span></a></li>
-        <li><a href="tools/dark-mode-toggle/"><b>Dark mode toggle</b><span>Follows your device, remembers your choice</span></a></li>
+        <li><a href="tools/calculator/"><b>Calculator</b><span>Try 0.1 + 0.2</span></a></li>
+        <li><a href="tools/loan-calculator/"><b>Loan calculator</b><span>Monthly qist in Pakistani rupees</span></a></li>
+        <li><a href="tools/digital-clock/"><b>Digital clock</b><span>Karachi time and other cities</span></a></li>
+        <li><a href="tools/calendar/"><b>Calendar</b><span>Gregorian and Hijri dates</span></a></li>
+        <li><a href="tools/character-counter/"><b>Character counter</b><span>Check a post or an SMS before you send it</span></a></li>
+        <li><a href="tools/tally-counter/"><b>Tally counter</b><span>Pick a target and keep count</span></a></li>
+        <li><a href="tools/colour-palette/"><b>Colour palette</b><span>Lock a colour and shuffle the rest</span></a></li>
+        <li><a href="tools/traffic-light/"><b>Traffic signal</b><span>Press the crossing button</span></a></li>
+        <li><a href="tools/dark-mode-toggle/"><b>Dark mode toggle</b><span>Try light, dark or your device setting</span></a></li>
       </ul>
     </section>
 
-    <section aria-labelledby="fx-h">
+    <section id="effects" class="directory" aria-labelledby="fx-h">
       <h2 id="fx-h">Effects</h2>
       <ul class="tools">
-        <li><a href="effects/typing-text/"><b>Typing text</b><span>Types and deletes phrases about me</span></a></li>
-        <li><a href="effects/project-cards/"><b>Project cards</b><span>A swipeable slider of my GitHub projects, no library</span></a></li>
+        <li><a href="effects/typing-text/"><b>Typing text</b><span>A few lines about me, typed out</span></a></li>
+        <li><a href="effects/project-cards/"><b>Project cards</b><span>Swipe through my GitHub projects</span></a></li>
       </ul>
     </section>
   </main>
 
   <footer class="foot">
-    <p>Made by <a href="https://github.com/Yaqoob-Samoon">Yaqoob Samoon</a>, Karachi. The look is inspired by Pakistani truck art.</p>
+    <p>Made by <a href="https://github.com/Yaqoob-Samoon">Yaqoob Samoon</a> in Karachi.</p>
+    <a href="https://github.com/Yaqoob-Samoon/Javascript-Basic-Projects-">Source on GitHub ↗</a>
+    <a href="#top">Back to top ↑</a>
   </footer>
 </body>
 </html>
